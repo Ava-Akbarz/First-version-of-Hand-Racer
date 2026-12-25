@@ -75,4 +75,4 @@ The camera picture is processed on your computer. The game does not save or uplo
 
 ## Author
 
-Ehsan Koushan ([@ehsan77ku](https://github.com/ehsan77ku))
+Ava Akbarzadehgerdabi
